@@ -68,7 +68,7 @@ This sub route is used to logout. the frontend needs to be redirected to this ro
 
 Middlewares:
 ```
-Authenticated Route!
+Authenticated
 ```
 
 Params:
