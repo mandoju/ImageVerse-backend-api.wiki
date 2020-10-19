@@ -2,6 +2,7 @@ This section will show information about the api routes:
 
 - [Auth Subroute](https://github.com/mandoju/ImageVerse-backend-api/wiki/Auth)
 - [Image Subroute](https://github.com/mandoju/ImageVerse-backend-api/wiki/Image)
+- [Like Subroute](https://github.com/mandoju/ImageVerse-backend-api/wiki/Like)
 
 ## Middlewares
 
